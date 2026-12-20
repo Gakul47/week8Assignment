@@ -1,0 +1,23 @@
+DAYMARK TO-DO APP — START HERE
+
+1) Install and start MongoDB Community Server. Keep the MongoDB service running.
+2) Open Terminal 1 in this project folder:
+      cd backend
+      npm install
+      npm run dev
+   The first backend start automatically creates backend/.env and generates a secure JWT secret. You do NOT need to copy/paste a JWT secret or create .env manually.
+3) Open Terminal 2 in this project folder:
+      cd frontend
+      npm install
+      npm run dev
+4) Open the frontend URL printed by Vite (usually http://localhost:5173).
+5) Create an account, then add, edit, complete, and delete tasks.
+
+API health check: http://localhost:5001/api/health
+
+If using MongoDB Atlas, edit backend/.env after its first creation and change MONGODB_URI. Never upload backend/.env to GitHub.
+
+Troubleshooting:
+- If the API says it cannot connect to MongoDB, start MongoDB or correct MONGODB_URI in backend/.env.
+- If port 5001 is busy, close the other process or change PORT in backend/.env.
+- If the frontend uses another port, update CLIENT_ORIGIN in backend/.env to match the Vite origin and restart the backend.
